@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC ควบคุม VEINMINER
+tc.vm.ui.lbl_user=§8ผู้เล่น:
+tc.vm.ui.lbl_mode=§8โหมด:
+tc.vm.ui.lbl_status=§8สถานะ:
+tc.vm.ui.status_on=§2● เปิด
+tc.vm.ui.status_off=§4○ ปิด
+tc.vm.ui.btn_cycle_title=§0โหมดการขุด
+tc.vm.ui.btn_cycle_desc=§5เปลี่ยนรูปแบบ
+tc.vm.ui.btn_blocks_title=§0ตัวกรอง
+tc.vm.ui.btn_blocks_desc=§5เลือกบล็อก
+tc.vm.ui.btn_stats_title=§0สถิติ
+tc.vm.ui.btn_stats_desc=§5ดูความคืบหน้า
+tc.vm.ui.btn_lang_title=§0ภาษา
+tc.vm.ui.btn_lang_desc=§5เลือกภาษา
+tc.vm.ui.btn_support_title=§eสนับสนุนผู้สร้าง
+tc.vm.ui.btn_support_desc=§6บริจาคและข้อกำหนด
+tc.vm.ui.btn_close=§cปิด
+tc.vm.ui.btn_back=§7กลับ
+tc.vm.ui.intro_title=§e§lผู้สร้างและการสนับสนุน
+tc.vm.ui.intro_content=§fสวัสดี! ฉันชื่อ §bToanCao§f.\n\n§7ขอบคุณที่ใช้งานมอดนี้ โปรดพิจารณาสนับสนุนฉัน!\n\n§6● โปรเจกต์: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ ข้อกำหนด: §7หากนำไปเผยแพร่ต่อ โปรดให้เครดิต §fToanCao §7และลิงก์ §fPaypal §7ของฉัน!
+tc.vm.ui.msg_saved=§aบันทึกแล้ว!
+
+## Admin Config
+tc.vm.admin.title=§l§4ตั้งค่าระบบ
+tc.vm.admin.max_blocks=จำกัดบล็อก
+tc.vm.admin.distance=รัศมีการสแกน
+tc.vm.admin.exhaustion=ความเหนื่อย/บล็อก
+tc.vm.admin.min_hunger=ความหิวขั้นต่ำ
+tc.vm.admin.break_delay=ความหน่วงการขุด
+tc.vm.admin.msg_saved=§aบันทึกการตั้งค่าแล้ว!
+
+## Block Filters
+tc.vm.filter.title=§l§2ตัวกรองบล็อก
+tc.vm.filter.all=บล็อกทั้งหมด
+tc.vm.filter.ores=แร่
+tc.vm.filter.logs=ไม้/ใบไม้
+tc.vm.filter.stones=หิน
+tc.vm.filter.shovel=ดิน/ทราย
+tc.vm.filter.misc=อื่นๆ
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] โหมด: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] ภาษา: §eไทย
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] สถานะ: 
+tc.vm.msg.status_on=§2เปิด
+tc.vm.msg.status_off=§4ปิด
+tc.vm.msg.err_wrong_tool=§cต้องการระดับเครื่องมือ: §e
+tc.vm.msg.err_hunger=§6คุณหิวเกินไป!
+tc.vm.msg.err_durability=§cเครื่องมือพัง!
+tc.vm.msg.mining_stopped=§eหยุดแล้ว.
+tc.vm.msg.mined_finish=§aเสร็จสิ้น!
+
+## Modes
+tc.vm.mode.standard=มาตรฐาน
+tc.vm.mode.tunnel=อุโมงค์
+tc.vm.mode.stairway=บันได (ลง)
+tc.vm.mode.stairway_up=บันได (ขึ้น)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=ปิดใช้งาน
+
+## Tiers
+tc.vm.tier.0=ไม้
+tc.vm.tier.1=หิน
+tc.vm.tier.2=เหล็ก
+tc.vm.tier.3=เพชร
+tc.vm.tier.4=เนเธอไรต์

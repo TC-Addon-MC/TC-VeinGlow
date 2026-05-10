@@ -1,0 +1,137 @@
+## =========================
+## UI & Menu
+## =========================
+tc.vm.ui.menu_title=§l§0TC CONTROL VEINMINER
+tc.vm.ui.lbl_user=§8Player:
+tc.vm.ui.lbl_mode=§8Mode:
+tc.vm.ui.lbl_status=§8Status:
+tc.vm.ui.lbl_activation=§8Activation:
+tc.vm.ui.lbl_filter=§8Filter:
+tc.vm.ui.lbl_outline=§8Outline & Color:
+
+tc.vm.ui.status_on=§2● ONLINE
+tc.vm.ui.status_off=§4○ OFFLINE
+
+tc.vm.ui.btn_cycle_title=§0Mining Mode
+tc.vm.ui.btn_cycle_desc=§5Change patterns
+
+tc.vm.ui.btn_blocks_title=§0Filters
+tc.vm.ui.btn_blocks_desc=§5Select blocks
+
+tc.vm.ui.btn_stats_title=§0Stats
+tc.vm.ui.btn_stats_desc=§5View progress
+
+tc.vm.ui.btn_lang_title=§0Language
+tc.vm.ui.btn_lang_desc=§5Select language
+
+tc.vm.ui.btn_support_title=§eSupport Creator
+tc.vm.ui.btn_support_desc=§6Donate & Terms
+
+tc.vm.ui.btn_tech_title=§0Tech Manager
+tc.vm.ui.btn_tech_desc=§5Activation & Filters
+
+tc.vm.ui.btn_visual_title=§0Visual Settings
+tc.vm.ui.btn_visual_desc=§5Colors & Outline
+
+tc.vm.ui.btn_close=§cClose
+tc.vm.ui.btn_back=§7Back
+
+tc.vm.ui.intro_title=§e§lAUTHOR & SUPPORT
+tc.vm.ui.intro_content=§fHi! I'm §bToanCao§f.\n\n§7Thank you for using this Add-on. Please consider supporting me!\n\n§6● Projects: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ TERMS: §7If you repost this, please include credit to §fToanCao §7and my §fPaypal §7link!
+tc.vm.ui.msg_saved=§aSaved!
+
+## =========================
+## Admin Config
+## =========================
+tc.vm.admin.title=§l§4SYSTEM CONFIG
+tc.vm.ui.settings_title=§l§0INTERFACE SETTINGS
+
+tc.vm.admin.max_blocks=Max Blocks
+tc.vm.admin.distance=Scan Radius
+tc.vm.admin.exhaustion=Exhaustion/Block
+tc.vm.admin.min_hunger=Min Hunger
+tc.vm.admin.break_delay=Break Delay
+tc.vm.admin.msg_saved=§aSettings saved!
+
+## =========================
+## Filters
+## =========================
+tc.vm.filter.title=§l§2BLOCK FILTERS
+tc.vm.filter.all=All Blocks
+tc.vm.filter.ores=Ores
+tc.vm.filter.logs=Logs/Leaves
+tc.vm.filter.stones=Stones
+tc.vm.filter.shovel=Dirt/Sand
+tc.vm.filter.misc=Others
+
+## =========================
+## Messages
+## =========================
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] Mode: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] Language: §eEnglish
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] Status: 
+tc.vm.msg.status_on=§2ON
+tc.vm.msg.status_off=§4OFF
+tc.vm.msg.err_wrong_tool=§cRequired tier: §e
+tc.vm.msg.err_hunger=§6Too hungry!
+tc.vm.msg.err_durability=§cTool broken!
+tc.vm.msg.mining_stopped=§eStopped.
+tc.vm.msg.mined_finish=§aDone!
+tc.vm.msg.color_applied=§aColor applied:
+
+## =========================
+## Modes
+## =========================
+tc.vm.mode.standard=Standard
+tc.vm.mode.tunnel=Tunnel
+tc.vm.mode.stairway=Stairway (Down)
+tc.vm.mode.stairway_up=Stairway (Up)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.circle=Circle
+tc.vm.mode.disabled=DISABLED
+
+## =========================
+## Tiers
+## =========================
+tc.vm.tier.0=Wood
+tc.vm.tier.1=Stone
+tc.vm.tier.2=Iron
+tc.vm.tier.3=Diamond
+tc.vm.tier.4=Netherite
+
+## =========================
+## UI & Menu Settings
+## =========================
+tc.vm.ui.btn_outline_color_title=Outline Color
+tc.vm.ui.btn_outline_color_desc=Change display frame color
+
+tc.vm.ui.btn_outline_config_title=Outline Config
+tc.vm.ui.btn_outline_config_desc=Style, count & distance
+
+tc.vm.ui.btn_advanced_title=Advanced Settings
+tc.vm.ui.btn_advanced_desc=Sound and particle effects
+
+## =========================
+## Outline & Color Menu
+## =========================
+tc.vm.ui.outline_config_title=§l§0OUTLINE CONFIG
+tc.vm.ui.outline_enable=Enable Outline
+tc.vm.ui.outline_shape=Outline Shape (Entity Style)
+tc.vm.ui.outline_show_count=Show Block Count
+tc.vm.ui.outline_show_dist=Show Distance
+
+tc.vm.ui.color_title=§l§0OUTLINE COLOR
+tc.vm.ui.color_select=Select display color:
+tc.vm.ui.color_opacity=Opacity (Alpha)
+
+## =========================
+## Values for JS Menu (STATE / VALUE)
+## =========================
+tc.vm.val.mode_sneak=Sneak + Hold
+tc.vm.val.mode_always=Always On
+
+tc.vm.val.outline_on=§2Visible
+tc.vm.val.outline_off=§cHidden
+
+tc.vm.val.filter_custom=Custom

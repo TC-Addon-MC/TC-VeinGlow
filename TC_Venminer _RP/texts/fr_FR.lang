@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC CONTROL VEINMINER
+tc.vm.ui.lbl_user=§8Joueur:
+tc.vm.ui.lbl_mode=§8Mode:
+tc.vm.ui.lbl_status=§8Statut:
+tc.vm.ui.status_on=§2● ACTIVÉ
+tc.vm.ui.status_off=§4○ DÉSACTIVÉ
+tc.vm.ui.btn_cycle_title=§0Mode de Minage
+tc.vm.ui.btn_cycle_desc=§5Changer de motif
+tc.vm.ui.btn_blocks_title=§0Filtres
+tc.vm.ui.btn_blocks_desc=§5Choisir les blocs
+tc.vm.ui.btn_stats_title=§0Stats
+tc.vm.ui.btn_stats_desc=§5Voir la progression
+tc.vm.ui.btn_lang_title=§0Langue
+tc.vm.ui.btn_lang_desc=§5Choisir la langue
+tc.vm.ui.btn_support_title=§eSoutenir l'Auteur
+tc.vm.ui.btn_support_desc=§6Don et Conditions
+tc.vm.ui.btn_close=§cFermer
+tc.vm.ui.btn_back=§7Retour
+tc.vm.ui.intro_title=§e§lAUTOR & SUPPORT
+tc.vm.ui.intro_content=§fSalut! Je suis §bToanCao§f.\n\n§7Merci d'utiliser cet Add-on. Pensez à me soutenir!\n\n§6● Projets: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ CONDITIONS: §7Si vous partagez, incluez le crédit à §fToanCao §7et mon lien §fPaypal§7!
+tc.vm.ui.msg_saved=§aEnregistré!
+
+## Configuration Admin
+tc.vm.admin.title=§l§4CONFIG SYSTÈME
+tc.vm.admin.max_blocks=Max Blocs
+tc.vm.admin.distance=Rayon de Scan
+tc.vm.admin.exhaustion=Épuisement/Bloc
+tc.vm.admin.min_hunger=Faim Min
+tc.vm.admin.break_delay=Délai de Casse
+tc.vm.admin.msg_saved=§aParamètres enregistrés!
+
+## Filtres
+tc.vm.filter.title=§l§2FILTRES DE BLOCS
+tc.vm.filter.all=Tous les Blocs
+tc.vm.filter.ores=Minerais
+tc.vm.filter.logs=Bûches/Feuilles
+tc.vm.filter.stones=Pierres
+tc.vm.filter.shovel=Terre/Sable
+tc.vm.filter.misc=Autres
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] Mode: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] Langue: §eFrançais
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] Statut: 
+tc.vm.msg.status_on=§2ON
+tc.vm.msg.status_off=§4OFF
+tc.vm.msg.err_wrong_tool=§cNiveau requis: §e
+tc.vm.msg.err_hunger=§6Trop faim!
+tc.vm.msg.err_durability=§cOutil cassé!
+tc.vm.msg.mining_stopped=§eArrêté.
+tc.vm.msg.mined_finish=§aTerminé!
+
+## Modes
+tc.vm.mode.standard=Standard
+tc.vm.mode.tunnel=Tunnel
+tc.vm.mode.stairway=Escalier (Bas)
+tc.vm.mode.stairway_up=Escalier (Haut)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=DÉSACTIVÉ
+
+## Tiers
+tc.vm.tier.0=Bois
+tc.vm.tier.1=Pierre
+tc.vm.tier.2=Fer
+tc.vm.tier.3=Diamant
+tc.vm.tier.4=Netherite

@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC KONTROL VEINMINER
+tc.vm.ui.lbl_user=§8Pemain:
+tc.vm.ui.lbl_mode=§8Mode:
+tc.vm.ui.lbl_status=§8Status:
+tc.vm.ui.status_on=§2● AKTIF
+tc.vm.ui.status_off=§4○ NONAKTIF
+tc.vm.ui.btn_cycle_title=§0Mode Penambangan
+tc.vm.ui.btn_cycle_desc=§5Ubah pola
+tc.vm.ui.btn_blocks_title=§0Filter
+tc.vm.ui.btn_blocks_desc=§5Pilih blok
+tc.vm.ui.btn_stats_title=§0Statistik
+tc.vm.ui.btn_stats_desc=§5Lihat progres
+tc.vm.ui.btn_lang_title=§0Bahasa
+tc.vm.ui.btn_lang_desc=§5Pilih bahasa
+tc.vm.ui.btn_support_title=§eDukung Pembuat
+tc.vm.ui.btn_support_desc=§6Donasi & Ketentuan
+tc.vm.ui.btn_close=§cTutup
+tc.vm.ui.btn_back=§7Kembali
+tc.vm.ui.intro_title=§e§lPENULIS & DUKUNGAN
+tc.vm.ui.intro_content=§fHalo! Saya §bToanCao§f.\n\n§7Terima kasih telah menggunakan Add-on ini. Harap pertimbangkan untuk mendukung saya!\n\n§6● Proyek: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ KETENTUAN: §7Jika Anda membagikan ulang, sertakan kredit ke §fToanCao §7dan tautan §fPaypal §7saya!
+tc.vm.ui.msg_saved=§aTersimpan!
+
+## Konfigurasi Admin
+tc.vm.admin.title=§l§4KONFIG SISTEM
+tc.vm.admin.max_blocks=Maks Blok
+tc.vm.admin.distance=Radius Scan
+tc.vm.admin.exhaustion=Kelelahan/Blok
+tc.vm.admin.min_hunger=Min Lapar
+tc.vm.admin.break_delay=Jeda Hancur
+tc.vm.admin.msg_saved=§aPengaturan tersimpan!
+
+## Filter
+tc.vm.filter.title=§l§2FILTER BLOK
+tc.vm.filter.all=Semua Blok
+tc.vm.filter.ores=Bijih
+tc.vm.filter.logs=Kayu/Daun
+tc.vm.filter.stones=Batu
+tc.vm.filter.shovel=Tanah/Pasir
+tc.vm.filter.misc=Lainnya
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] Mode: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] Bahasa: §eIndonesia
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] Status: 
+tc.vm.msg.status_on=§2AKTIF
+tc.vm.msg.status_off=§4NONAKTIF
+tc.vm.msg.err_wrong_tool=§cTingkat alat diperlukan: §e
+tc.vm.msg.err_hunger=§6Terlalu lapar!
+tc.vm.msg.err_durability=§cAlat rusak!
+tc.vm.msg.mining_stopped=§eBerhenti.
+tc.vm.msg.mined_finish=§aSelesai!
+
+## Modes
+tc.vm.mode.standard=Standar
+tc.vm.mode.tunnel=Terowongan
+tc.vm.mode.stairway=Tangga (Bawah)
+tc.vm.mode.stairway_up=Tangga (Atas)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=NONAKTIF
+
+## Tiers
+tc.vm.tier.0=Kayu
+tc.vm.tier.1=Batu
+tc.vm.tier.2=Besi
+tc.vm.tier.3=Berlian
+tc.vm.tier.4=Netherite

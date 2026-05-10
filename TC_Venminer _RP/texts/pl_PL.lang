@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC KONTROLA VEINMINER
+tc.vm.ui.lbl_user=§8Gracz:
+tc.vm.ui.lbl_mode=§8Tryb:
+tc.vm.ui.lbl_status=§8Status:
+tc.vm.ui.status_on=§2● WŁĄCZONE
+tc.vm.ui.status_off=§4○ WYŁĄCZONE
+tc.vm.ui.btn_cycle_title=§0Tryb Kopania
+tc.vm.ui.btn_cycle_desc=§5Zmień schemat
+tc.vm.ui.btn_blocks_title=§0Filtry
+tc.vm.ui.btn_blocks_desc=§5Wybierz bloki
+tc.vm.ui.btn_stats_title=§0Statystyki
+tc.vm.ui.btn_stats_desc=§5Zobacz postęp
+tc.vm.ui.btn_lang_title=§0Język
+tc.vm.ui.btn_lang_desc=§5Wybierz język
+tc.vm.ui.btn_support_title=§eWesprzyj Autora
+tc.vm.ui.btn_support_desc=§6Dotacja i Warunki
+tc.vm.ui.btn_close=§cZamknij
+tc.vm.ui.btn_back=§7Wstecz
+tc.vm.ui.intro_title=§e§lAUTOR I WSPARCIE
+tc.vm.ui.intro_content=§fCześć! Jestem §bToanCao§f.\n\n§7Dziękuję za korzystanie z tego dodatku. Rozważ wsparcie mnie!\n\n§6● Projekty: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ WARUNKI: §7Jeśli udostępniasz, dodaj kredyt dla §fToanCao §7oraz link do §fPaypal§7!
+tc.vm.ui.msg_saved=§aZapisano!
+
+## System Config
+tc.vm.admin.title=§l§4KONFIG SYSTEMU
+tc.vm.admin.max_blocks=Maks Bloków
+tc.vm.admin.distance=Promień Skanu
+tc.vm.admin.exhaustion=Zmęczenie/Blok
+tc.vm.admin.min_hunger=Min Głód
+tc.vm.admin.break_delay=Opóźnienie
+tc.vm.admin.msg_saved=§aUstawienia zapisane!
+
+## Block Filters
+tc.vm.filter.title=§l§2FILTRY BLOKÓW
+tc.vm.filter.all=Wszystkie Bloki
+tc.vm.filter.ores=Rudy
+tc.vm.filter.logs=Drewno/Liście
+tc.vm.filter.stones=Kamienie
+tc.vm.filter.shovel=Ziemia/Piasek
+tc.vm.filter.misc=Inne
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] Tryb: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] Język: §ePolski
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] Status: 
+tc.vm.msg.status_on=§2WŁ
+tc.vm.msg.status_off=§4WYŁ
+tc.vm.msg.err_wrong_tool=§cWymagany poziom: §e
+tc.vm.msg.err_hunger=§6Jesteś zbyt głodny!
+tc.vm.msg.err_durability=§cNarzędzie zniszczone!
+tc.vm.msg.mining_stopped=§eZatrzymano.
+tc.vm.msg.mined_finish=§aGotowe!
+
+## Modes
+tc.vm.mode.standard=Standardowy
+tc.vm.mode.tunnel=Tunel
+tc.vm.mode.stairway=Schody (Dół)
+tc.vm.mode.stairway_up=Schody (Góra)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=WYŁĄCZONE
+
+## Tiers
+tc.vm.tier.0=Drewno
+tc.vm.tier.1=Kamień
+tc.vm.tier.2=Żelazo
+tc.vm.tier.3=Diament
+tc.vm.tier.4=Netheryt

@@ -1,0 +1,40 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "TC  VeinFlow(RS)",
+        "description": "TC  VeinFlow\nAuthor: ToanCao\nCurseForge: https://www.curseforge.com/members/toancao/projects",
+        "uuid": "23e74517-4ba6-48be-a4c4-a9c814effa55",
+        "version": [
+            1,
+            9,
+            0
+        ],
+        "min_engine_version": [
+            1,
+            21,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "description": "TC  VeinFlow Resources",
+            "type": "resources",
+            "uuid": "5e1a3b2c-4d5f-6a7b-8c9d-0e1f2a3b4c5d",
+            "version": [
+                1,
+                9,
+                0
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "828bd12f-feba-45bb-8080-1385627d5b24",
+            "version": [
+                1,
+                9,
+                0
+            ]
+        }
+    ]
+}

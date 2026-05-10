@@ -1,0 +1,56 @@
+1.2.1:
+- Add button rs
+- Fix error when miner stone
+- Fix ice
+- Fix lang menu
+
+1.3:
+- Đặt đuốt khi đào( áp dụng với line, 1*2)
+- Admin setting: maxthay vì thanh kéo thì giờ là nhập
+- Spiral Staircase (Cầu thang xoắn ốc) ( 2 chiều lên và xuống)( có thể cho người chơi di chuyển)
+- Add max block hiển thị trên menu
+- hình trònV2: to hơn chuẩn hơn
+- Đào Theo hình xương cá
+- Tunnel 3×3
+- Diagonal Tunnel - Hầm chéo 45°
+- ArcTunnel: Đường hình cung
+- Cube 5×5×5 - Đào khối lớn 5×5×5
+- Plus Pattern - Đào hình dấu cộng 4 hướng
+- Star Pattern - Đào hình ngôi sao
+- Sphere 7×7 - Đào hình cầu
+- Dome Builder - Làm mái vòm
+- Thêm thông tin giới hạn và qua trang chế độ vì nhiều chế độ quá
+- Spiral Mining (Đào xoáy ốc)
+- Sửa việc chỉnh màu bị lỗi khi ở các ngôn ngữ khác
+- Random Chaos - Đào ngẫu nhiên mọi hướng, tức là lan tới mọi hướng k quy luật gì cả, có thể đào block hoạt k đào block
+- Zigzag Pattern - Đào ziczac
+- Cuốc đất , xẻn vein và việc múc nước cũng thế
+- ngừng đào khi dụng cụ hư
+- Tự động đổi dụng cụ khi hư
+- Ngăn chặn khối "mồ côi": Nếu có một khoảng trống (không khí hoặc khối khác loại) rộng hơn 2 block, các khối phía sau sẽ không được highlight, tránh việc load nhầm các khối ở xa không liên quan.
+- Safe TunnelĐào hầm có thể che nước và lava
+- Tự động mở cửa x2
+1.3.1
+- delete đào viền
+- bổ sung âm thanh menu
+- fix lỗi mở menu khi book eror bằng cách tích hợp và làm đẹp cho lore 
+1.4.0:
+- Bổ sung hud, bổ sung action, menu chỉnh sửa hud, và action
+- Bổ sung nếu cầm item tên đã đặt trong hệ thống thì sẽ kích hoạt ven
+- Fix tối ưu hóa hight light khi đào
+- Fix lỗi khi đào bên địa ngục
+- Tối ưu hóa xẻn và hoe và bucket
+- Khắc phục lỗi khi chuyển đổi tool + bảo vệ tool
+- Bổ sung độ đói cho các loại khác
+
+Dự kiến: 
+- mana riêng
+- Hoặc item fuel (battery / core)
+- API cho addon khác hook vào
+- Support custom block tag
+- Compatibility mode
+- Đào để unlock chế độ
+- Enchantment riêng cho VeinFlow
+- Thêm nhiệm vụ
+- Sửa chuột click ruộng
+
