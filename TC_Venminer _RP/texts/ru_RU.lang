@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC CONTROL VEINMINER
+tc.vm.ui.lbl_user=§8Игрок:
+tc.vm.ui.lbl_mode=§8Режим:
+tc.vm.ui.lbl_status=§8Статус:
+tc.vm.ui.status_on=§2● ВКЛЮЧЕНО
+tc.vm.ui.status_off=§4○ ВЫКЛЮЧЕНО
+tc.vm.ui.btn_cycle_title=§0Сменить режим
+tc.vm.ui.btn_cycle_desc=§5Изменить шаблон
+tc.vm.ui.btn_blocks_title=§0Фильтры
+tc.vm.ui.btn_blocks_desc=§5Выбрать блоки
+tc.vm.ui.btn_stats_title=§0Статистика
+tc.vm.ui.btn_stats_desc=§5Ваш прогресс
+tc.vm.ui.btn_lang_title=§0Язык
+tc.vm.ui.btn_lang_desc=§5Выбрать язык
+tc.vm.ui.btn_support_title=§eПоддержка автора
+tc.vm.ui.btn_support_desc=§6Донат и правила
+tc.vm.ui.btn_close=§cЗакрыть
+tc.vm.ui.btn_back=§7Назад
+tc.vm.ui.intro_title=§e§lОБ АВТОРЕ
+tc.vm.ui.intro_content=§fПривет! Я §bToanCao§f.\n\n§7Пожалуйста, поддержите меня!\n\n§6● Projetos: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ ПРАВИЛА: §7Указывайте авторство §fToanCao§7!
+tc.vm.ui.msg_saved=§aСохранено!
+
+## Admin Config
+tc.vm.admin.title=§l§4НАСТРОЙКИ
+tc.vm.admin.max_blocks=Макс. блоков
+tc.vm.admin.distance=Радиус
+tc.vm.admin.exhaustion=Усталость
+tc.vm.admin.min_hunger=Мин. голод
+tc.vm.admin.break_delay=Задержка
+tc.vm.admin.msg_saved=§aНастройки сохранены!
+
+## Block Filters
+tc.vm.filter.title=§l§2BLOCK FILTERS
+tc.vm.filter.all=All Blocks
+tc.vm.filter.ores=Ores
+tc.vm.filter.logs=Logs/Leaves
+tc.vm.filter.stones=Stones
+tc.vm.filter.shovel=Dirt/Sand
+tc.vm.filter.misc=Others
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] Режим: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] Язык: §eРусский
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] Статус: 
+tc.vm.msg.status_on=§2ВКЛ
+tc.vm.msg.status_off=§4ВЫКЛ
+tc.vm.msg.err_wrong_tool=§cНужен уровень: §e
+tc.vm.msg.err_hunger=§6Вы голодны!
+tc.vm.msg.err_durability=§cИнструмент сломан!
+tc.vm.msg.mining_stopped=§eОстановлено.
+tc.vm.msg.mined_finish=§aГотово!
+
+## Modes
+tc.vm.mode.standard=Стандарт
+tc.vm.mode.tunnel=Тоннель
+tc.vm.mode.stairway=Вниз
+tc.vm.mode.stairway_up=Вверх
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=ВЫКЛЮЧЕНО
+
+## Tiers
+tc.vm.tier.0=Дерево
+tc.vm.tier.1=Камень
+tc.vm.tier.2=Железо
+tc.vm.tier.3=Алмаз
+tc.vm.tier.4=Незерит

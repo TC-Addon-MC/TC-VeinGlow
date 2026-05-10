@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC CONTROL VEINMINER
+tc.vm.ui.lbl_user=§8プレイヤー:
+tc.vm.ui.lbl_mode=§8モード:
+tc.vm.ui.lbl_status=§8状態:
+tc.vm.ui.status_on=§2● 有効
+tc.vm.ui.status_off=§4○ 無効
+tc.vm.ui.btn_cycle_title=§0採掘モード
+tc.vm.ui.btn_cycle_desc=§5掘削パターンを変更
+tc.vm.ui.btn_blocks_title=§0フィルター
+tc.vm.ui.btn_blocks_desc=§5ブロック選択
+tc.vm.ui.btn_stats_title=§0統計
+tc.vm.ui.btn_stats_desc=§5進行状況
+tc.vm.ui.btn_lang_title=§0言語
+tc.vm.ui.btn_lang_desc=§5言語を選択
+tc.vm.ui.btn_support_title=§e作者を支援
+tc.vm.ui.btn_support_desc=§6寄付と利用規約
+tc.vm.ui.btn_close=§c閉じる
+tc.vm.ui.btn_back=§7戻る
+tc.vm.ui.intro_title=§e§l作者とサポート
+tc.vm.ui.intro_content=§fこんにちは！私は §bToanCao§f です。\n\n§7このアドオンをご利用いただきありがとうございます！\n\n§6● プロジェクト: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ 規約: §7再配布する場合は §fToanCao§7 を明記してください。
+tc.vm.ui.msg_saved=§a保存しました!
+
+## System Config
+tc.vm.admin.title=§l§4システム設定
+tc.vm.admin.max_blocks=最大ブロック数
+tc.vm.admin.distance=スキャン範囲
+tc.vm.admin.exhaustion=消耗/ブロック
+tc.vm.admin.min_hunger=最小空腹値
+tc.vm.admin.break_delay=採掘遅延
+tc.vm.admin.msg_saved=§a設定を更新しました!
+
+## Block Filters
+tc.vm.filter.title=§l§2ブロックフィルター
+tc.vm.filter.all=すべてのブロック
+tc.vm.filter.ores=鉱石
+tc.vm.filter.logs=木材
+tc.vm.filter.stones=石
+tc.vm.filter.shovel=土・砂
+tc.vm.filter.misc=その他
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] モード: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] 言語: §e日本語
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] 状態: 
+tc.vm.msg.status_on=§2有効
+tc.vm.msg.status_off=§4無効
+tc.vm.msg.err_wrong_tool=§c必要なツールレベル: §e
+tc.vm.msg.err_hunger=§6お腹が空いています!
+tc.vm.msg.err_durability=§cツールが壊れました!
+tc.vm.msg.mining_stopped=§e停止しました.
+tc.vm.msg.mined_finish=§a完了!
+
+## Modes
+tc.vm.mode.standard=標準
+tc.vm.mode.tunnel=トンネル
+tc.vm.mode.stairway=階段(下)
+tc.vm.mode.stairway_up=階段(上)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=無効
+
+## Tiers
+tc.vm.tier.0=木
+tc.vm.tier.1=石
+tc.vm.tier.2=鉄
+tc.vm.tier.3=ダイヤモンド
+tc.vm.tier.4=ネザライト

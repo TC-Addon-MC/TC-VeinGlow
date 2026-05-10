@@ -1,0 +1,174 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "tcven:tc_selected_block",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "tc:style_id": {
+          "type": "int",
+          "default": 0,
+          "range": [
+            0,
+            15
+          ],
+          "client_sync": true
+        },
+        "tc:opacity": {
+          "type": "int",
+          "default": 100,
+          "range": [
+            0,
+            100
+          ],
+          "client_sync": true
+        },
+        "tc:north": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:south": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:east": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:west": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:up": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:down": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:ne": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:nw": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:se": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:sw": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:bn": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:bs": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:be": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:bw": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:tn": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:ts": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:te": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        },
+        "tc:tw": {
+          "type": "bool",
+          "default": true,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "tc:despawn": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "tc_selected_block"
+        ]
+      },
+      "minecraft:timer": {
+        "looping": false,
+        "time": 30,
+        "time_down_event": {
+          "event": "tc:despawn"
+        }
+      },
+      "minecraft:physics": {
+        "has_collision": false,
+        "has_gravity": false
+      },
+      "minecraft:collision_box": {
+        "width": 0,
+        "height": 0
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:movement": {
+        "value": 0.0
+      },
+      "minecraft:damage_sensor": {
+        "triggers": {
+          "cause": "all",
+          "deals_damage": false
+        }
+      },
+      "minecraft:fire_immune": true,
+      "minecraft:water_movement": {
+        "drag_factor": 0
+      }
+    },
+    "events": {
+      "tc:despawn": {
+        "add": {
+          "component_groups": [
+            "tc:despawn"
+          ]
+        }
+      }
+    }
+  }
+}

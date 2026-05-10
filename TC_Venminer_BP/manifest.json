@@ -1,0 +1,94 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TC VeinFlow (BH)",
+    "description": "TC VeinFlow - Vein Mining (by ToanCao)\nCurseForge: https://www.curseforge.com/members/toancao/projects",
+    "uuid": "828bd12f-feba-45bb-8080-1385627d5b24",
+    "version": [
+      1,
+      9,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "ToanCao"
+    ]
+  },
+  "subpacks": [
+    {
+      "folder_name": "superlag",
+      "name": "Super Lag Vein (2000)",
+      "memory_tier": 4
+    },
+    {
+      "folder_name": "low",
+      "name": "Low Vein (64)",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "lag",
+      "name": "Lag Vein (500)",
+      "memory_tier": 3
+    },
+    {
+      "folder_name": "normal",
+      "name": "Normal Vein (150)",
+      "memory_tier": 2
+    }
+  ],
+  "modules": [
+    {
+      "description": "TC VeinFlow",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "8380d21a-82c5-48f8-95c0-120636255e40",
+      "version": [
+        1,
+        9,
+        0
+      ],
+      "entry": "scripts/tc_main.js"
+    },
+    {
+      "description": "TC VeinFlow - Data Module",
+      "type": "data",
+      "uuid": "d5448375-6e60-4925-9276-8e54823812fa",
+      "version": [
+        1,
+        9,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.2.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "23e74517-4ba6-48be-a4c4-a9c814effa55",
+      "version": [
+        1,
+        9,
+        0
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "label",
+      "text": "§l§eTC VeinFlow§r\n\nSubpacks are only initial presets.\nAfter entering the world, please adjust settings in-game.\n\n§c⚠ High lag levels may cause FPS drops"
+    }
+  ]
+}

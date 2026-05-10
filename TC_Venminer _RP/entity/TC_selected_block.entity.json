@@ -1,0 +1,85 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "tcven:tc_selected_block",
+            "materials": {
+                "default": "glow_in_walls"
+            },
+            "textures": {
+                "default": "textures/particles/TC_selected_block"
+            },
+            "geometry": {
+                "default": "geometry.TC_selected_block"
+            },
+            "animations": {
+                "offset": "animation.TC_selected_block.offset"
+            },
+            "scripts": {
+                "scale": "1.00",
+                "pre_animation": [
+                    "v.north = !q.property('tc:north');",
+                    "v.south = !q.property('tc:south');",
+                    "v.east  = !q.property('tc:east');",
+                    "v.west  = !q.property('tc:west');",
+                    "v.up    = !q.property('tc:up');",
+                    "v.down  = !q.property('tc:down');",
+                    "v.ne = !q.property('tc:ne');",
+                    "v.nw = !q.property('tc:nw');",
+                    "v.se = !q.property('tc:se');",
+                    "v.sw = !q.property('tc:sw');",
+                    "v.bn = !q.property('tc:bn');",
+                    "v.bs = !q.property('tc:bs');",
+                    "v.tn = !q.property('tc:tn');",
+                    "v.ts = !q.property('tc:ts');",
+                    "v.be = !q.property('tc:be');",
+                    "v.bw = !q.property('tc:bw');",
+                    "v.te = !q.property('tc:te');",
+                    "v.tw = !q.property('tc:tw');",
+                    "v.visible_ne = ( (!v.north && !v.east) || (v.north && v.east && !v.ne) || (!v.north && v.east && v.ne) || (v.north && !v.east && v.ne) );",
+                    "v.visible_nw = ( (!v.north && !v.west) || (v.north && v.west && !v.nw) || (!v.north && v.west && v.nw) || (v.north && !v.west && v.nw) );",
+                    "v.visible_se = ( (!v.south && !v.east) || (v.south && v.east && !v.se) || (!v.south && v.east && v.se) || (v.south && !v.east && v.se) );",
+                    "v.visible_sw = ( (!v.south && !v.west) || (v.south && v.west && !v.sw) || (!v.south && v.west && v.sw) || (v.south && !v.west && v.sw) );",
+                    "v.visible_bn = ( (!v.north && !v.down) || (v.down && v.bn && !v.north) || (!v.down && v.bn && v.north) );",
+                    "v.visible_bs = ( (!v.south && !v.down) || (v.down && v.bs && !v.south) || (!v.down && v.bs && v.south) );",
+                    "v.visible_tn = ( (!v.north && !v.up)   || (v.up && v.tn && !v.north)   || (!v.up && v.tn && v.north) );",
+                    "v.visible_ts = ( (!v.south && !v.up)   || (v.up && v.ts && !v.south)   || (!v.up && v.ts && v.south) );",
+                    "v.visible_be = ( (!v.down && !v.east) || (v.down && v.be && !v.east) || (!v.down && v.be) );",
+                    "v.visible_bw = ( (!v.down && !v.west) || (v.down && v.bw && !v.west) || (!v.down && v.bw) );",
+                    "v.visible_te = ( (!v.up   && !v.east) || (v.up   && v.te && !v.east) || (!v.up   && v.te) );",
+                    "v.visible_tw = ( (!v.up   && !v.west) || (v.up   && v.tw && !v.west) || (!v.up   && v.tw) );",
+                    "v.style = q.property('tc:style_id');",
+                    "v.rain_speed = 150.0;",
+                    "v.angle = query.life_time * v.rain_speed;",
+                   "v.rain_r = math.clamp(math.cos(v.angle) * 2.0 + 0.5, 0, 1);",
+                    "v.rain_g = math.clamp(math.cos(v.angle + 120) * 2.0 + 0.5, 0, 1);",
+                    "v.rain_b = math.clamp(math.cos(v.angle + 240) * 2.0 + 0.5, 0, 1);",  
+                    "v.r = 1.0; v.g = 1.0; v.b = 1.0;",
+                    "v.style == 1  ? { v.r = 1.0; v.g = 0.2; v.b = 0.2; } : 0;",
+                    "v.style == 2  ? { v.r = 1.0; v.g = 0.6; v.b = 0.0; } : 0;",
+                    "v.style == 3  ? { v.r = 1.0; v.g = 1.0; v.b = 0.0; } : 0;",
+                    "v.style == 4  ? { v.r = 0.5; v.g = 1.0; v.b = 0.0; } : 0;",
+                    "v.style == 5  ? { v.r = 0.0; v.g = 0.5; v.b = 0.0; } : 0;",
+                    "v.style == 6  ? { v.r = 0.0; v.g = 1.0; v.b = 1.0; } : 0;",
+                    "v.style == 7  ? { v.r = 0.4; v.g = 0.6; v.b = 1.0; } : 0;",
+                    "v.style == 8  ? { v.r = 0.0; v.g = 0.0; v.b = 1.0; } : 0;",
+                    "v.style == 9  ? { v.r = 0.5; v.g = 0.0; v.b = 1.0; } : 0;",
+                    "v.style == 10 ? { v.r = 1.0; v.g = 0.0; v.b = 1.0; } : 0;",
+                    "v.style == 11 ? { v.r = 1.0; v.g = 0.6; v.b = 0.8; } : 0;",
+                    "v.style == 12 ? { v.r = 0.6; v.g = 0.4; v.b = 0.2; } : 0;",
+                    "v.style == 13 ? { v.r = 0.5; v.g = 0.5; v.b = 0.5; } : 0;",
+                    "v.style == 14 ? { v.r = 0.1; v.g = 0.1; v.b = 0.1; } : 0;",
+                    "v.style == 15 ? { v.r = v.rain_r; v.g = v.rain_g; v.b = v.rain_b; } : 0;",
+                    "v.opacity = q.property('tc:opacity') / 100.0;",
+                    "v.a = v.opacity;"
+                ],
+                "animate": [
+                    "offset"
+                ]
+            },
+            "render_controllers": [
+                "controller.render.TC_veinminer.selected_block"
+            ]
+        }
+    }
+}

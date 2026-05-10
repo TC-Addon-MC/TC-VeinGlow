@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC CONTROL VEINMINER
+tc.vm.ui.lbl_user=§8플레이어:
+tc.vm.ui.lbl_mode=§8모드:
+tc.vm.ui.lbl_status=§8상태:
+tc.vm.ui.status_on=§2● 활성화
+tc.vm.ui.status_off=§4○ 비활성화
+tc.vm.ui.btn_cycle_title=§0채굴 모드
+tc.vm.ui.btn_cycle_desc=§5채굴 방식 변경
+tc.vm.ui.btn_blocks_title=§0필터
+tc.vm.ui.btn_blocks_desc=§5블록 선택
+tc.vm.ui.btn_stats_title=§0통계
+tc.vm.ui.btn_stats_desc=§5진행 상황
+tc.vm.ui.btn_lang_title=§0언어
+tc.vm.ui.btn_lang_desc=§5언어 선택
+tc.vm.ui.btn_support_title=§e제작자 지원
+tc.vm.ui.btn_support_desc=§6후원 및 약관
+tc.vm.ui.btn_close=§c닫기
+tc.vm.ui.btn_back=§7뒤로
+tc.vm.ui.intro_title=§e§l제작자 및 지원
+tc.vm.ui.intro_content=§f안녕하세요! 저는 §bToanCao§f 입니다.\n\n§7이 애드온을 사용해 주셔서 감사합니다!\n\n§6● 프로젝트: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ 규정: §7재배포 시 §fToanCao§7 를 표기해 주세요.
+tc.vm.ui.msg_saved=§a저장됨!
+
+## System Config
+tc.vm.admin.title=§l§4시스템 설정
+tc.vm.admin.max_blocks=최대 블록 수
+tc.vm.admin.distance=스캔 반경
+tc.vm.admin.exhaustion=소모/블록
+tc.vm.admin.min_hunger=최소 허기
+tc.vm.admin.break_delay=채굴 지연
+tc.vm.admin.msg_saved=§a설정이 업데이트되었습니다!
+
+## Block Filters
+tc.vm.filter.title=§l§2블록 필터
+tc.vm.filter.all=모든 블록
+tc.vm.filter.ores=광물
+tc.vm.filter.logs=나무
+tc.vm.filter.stones=돌
+tc.vm.filter.shovel=흙/모래
+tc.vm.filter.misc=기타
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] 모드: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] 언어: §e한국어
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] 상태: 
+tc.vm.msg.status_on=§2켜짐
+tc.vm.msg.status_off=§4꺼짐
+tc.vm.msg.err_wrong_tool=§c필요한 도구 등급: §e
+tc.vm.msg.err_hunger=§6너무 배고픕니다!
+tc.vm.msg.err_durability=§c도구가 부서졌습니다!
+tc.vm.msg.mining_stopped=§e중지됨.
+tc.vm.msg.mined_finish=§a완료!
+
+## Modes
+tc.vm.mode.standard=기본
+tc.vm.mode.tunnel=터널
+tc.vm.mode.stairway=계단(아래)
+tc.vm.mode.stairway_up=계단(위)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=비활성화
+
+## Tiers
+tc.vm.tier.0=나무
+tc.vm.tier.1=돌
+tc.vm.tier.2=철
+tc.vm.tier.3=다이아몬드
+tc.vm.tier.4=네더라이트

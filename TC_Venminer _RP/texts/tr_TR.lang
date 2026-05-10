@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC KONTROL VEINMINER
+tc.vm.ui.lbl_user=§8Oyuncu:
+tc.vm.ui.lbl_mode=§8Mod:
+tc.vm.ui.lbl_status=§8Durum:
+tc.vm.ui.status_on=§2● AÇIK
+tc.vm.ui.status_off=§4○ KAPALI
+tc.vm.ui.btn_cycle_title=§0Kazma Modu
+tc.vm.ui.btn_cycle_desc=§5Desen değiştir
+tc.vm.ui.btn_blocks_title=§0Filtreler
+tc.vm.ui.btn_blocks_desc=§5Blokları seç
+tc.vm.ui.btn_stats_title=§0İstatistikler
+tc.vm.ui.btn_stats_desc=§5İlerlemeyi gör
+tc.vm.ui.btn_lang_title=§0Dil
+tc.vm.ui.btn_lang_desc=§5Dil seçin
+tc.vm.ui.btn_support_title=§eYapımcıyı Destekle
+tc.vm.ui.btn_support_desc=§6Bağış ve Şartlar
+tc.vm.ui.btn_close=§cKapat
+tc.vm.ui.btn_back=§7Geri
+tc.vm.ui.intro_title=§e§lYAZAR VE DESTEK
+tc.vm.ui.intro_content=§fMerhaba! Ben §bToanCao§f.\n\n§7Bu eklentiyi kullandığınız için teşekkürler. Lütfen beni desteklemeyi düşünün!\n\n§6● Projeler: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ ŞARTLAR: §7Paylaşırsanız, lütfen §fToanCao§7'ya kredi verin ve §fPaypal§7 linkimi ekleyin!
+tc.vm.ui.msg_saved=§aKaydedildi!
+
+## Admin Config
+tc.vm.admin.title=§l§4SİSTEM AYARI
+tc.vm.admin.max_blocks=Maks Blok
+tc.vm.admin.distance=Tarama Yarıçapı
+tc.vm.admin.exhaustion=Yorgunluk/Blok
+tc.vm.admin.min_hunger=Min Açlık
+tc.vm.admin.break_delay=Kırma Gecikmesi
+tc.vm.admin.msg_saved=§aAyarlar kaydedildi!
+
+## Block Filters
+tc.vm.filter.title=§l§2BLOK FİLTRELERİ
+tc.vm.filter.all=Tüm Bloklar
+tc.vm.filter.ores=Cevherler
+tc.vm.filter.logs=Odunlar/Yapraklar
+tc.vm.filter.stones=Taşlar
+tc.vm.filter.shovel=Toprak/Kum
+tc.vm.filter.misc=Diğerleri
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] Mod: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] Dil: §eTürkçe
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] Durum: 
+tc.vm.msg.status_on=§2AÇIK
+tc.vm.msg.status_off=§4KAPALI
+tc.vm.msg.err_wrong_tool=§cGerekli seviye: §e
+tc.vm.msg.err_hunger=§6Çok açsın!
+tc.vm.msg.err_durability=§cAlet kırıldı!
+tc.vm.msg.mining_stopped=§eDurduruldu.
+tc.vm.msg.mined_finish=§aBitti!
+
+## Modes
+tc.vm.mode.standard=Standart
+tc.vm.mode.tunnel=Tünel
+tc.vm.mode.stairway=Merdiven (Aşağı)
+tc.vm.mode.stairway_up=Merdiven (Yukarı)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=KAPALI
+
+## Tiers
+tc.vm.tier.0=Tahta
+tc.vm.tier.1=Taş
+tc.vm.tier.2=Demir
+tc.vm.tier.3=Elmas
+tc.vm.tier.4=Netherit

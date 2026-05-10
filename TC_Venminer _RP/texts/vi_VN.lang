@@ -1,0 +1,69 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC CONTROL VEINMINER
+tc.vm.ui.lbl_user=§8Người chơi:
+tc.vm.ui.lbl_mode=§8Chế độ:
+tc.vm.ui.lbl_status=§8Trạng thái:
+tc.vm.ui.status_on=§2● BẬT
+tc.vm.ui.status_off=§4○ TẮT
+tc.vm.ui.btn_cycle_title=§0Chế Độ Đào
+tc.vm.ui.btn_cycle_desc=§5Thay đổi kiểu phá block
+tc.vm.ui.btn_blocks_title=§0Bộ Lọc
+tc.vm.ui.btn_blocks_desc=§5Chọn loại block
+tc.vm.ui.btn_stats_title=§0Thống Kê
+tc.vm.ui.btn_stats_desc=§5Xem dữ liệu cá nhân
+tc.vm.ui.btn_lang_title=§0Ngôn Ngữ
+tc.vm.ui.btn_lang_desc=§5Chọn ngôn ngữ hiển thị
+tc.vm.ui.btn_support_title=§eHỗ Trợ Tác Giả
+tc.vm.ui.btn_support_desc=§6Ủng hộ & Bản quyền
+tc.vm.ui.btn_close=§cĐóng
+tc.vm.ui.btn_back=§7Quay Lại
+tc.vm.ui.intro_title=§e§lVỀ TÁC GIẢ & HỖ TRỢ
+tc.vm.ui.intro_content=§fChào bạn! Mình là §bToanCao§f.\n\n§7Cảm ơn bạn đã sử dụng Add-on. Hãy ủng hộ để mình có thêm động lực phát triển tiếp!\n\n§6● Link Dự Án: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ QUY ĐỊNH: §7Nếu đăng tải lại, vui lòng ghi rõ nguồn §fToanCao §7và link §fPaypal§7.
+tc.vm.ui.msg_saved=§aĐã lưu!
+
+## Admin Config
+tc.vm.admin.title=§l§4CẤU HÌNH HỆ THỐNG
+tc.vm.admin.max_blocks=Giới hạn Block
+tc.vm.admin.distance=Bán kính quét
+tc.vm.admin.exhaustion=Độ kiệt sức/Block
+tc.vm.admin.min_hunger=Độ đói tối thiểu
+tc.vm.admin.break_delay=Tốc độ đào (Tick)
+tc.vm.admin.msg_saved=§aĐã cập nhật hệ thống!
+
+## Block Filters
+tc.vm.filter.title=§l§2BỘ LỌC BLOCK
+tc.vm.filter.all=Tất cả Block
+tc.vm.filter.ores=Quặng (Ores)
+tc.vm.filter.logs=Gỗ (Logs/Leaves)
+tc.vm.filter.stones=Đá (Stones)
+tc.vm.filter.shovel=Đất/Cát (Shovel)
+tc.vm.filter.misc=Khác
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] Chế độ: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] Ngôn ngữ: §eTiếng Việt
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] Trạng thái: 
+tc.vm.msg.status_on=§2BẬT
+tc.vm.msg.status_off=§4TẮT
+tc.vm.msg.err_wrong_tool=§cBạn cần công cụ cấp: §e
+tc.vm.msg.err_hunger=§6Bạn quá đói!
+tc.vm.msg.err_durability=§cCông cụ đã hỏng!
+tc.vm.msg.mining_stopped=§eĐã dừng đào.
+tc.vm.msg.mined_finish=§aHoàn tất!
+
+## Modes
+tc.vm.mode.standard=Mặc Định
+tc.vm.mode.tunnel=Đào Hầm
+tc.vm.mode.stairway=Cầu Thang (Xuống)
+tc.vm.mode.stairway_up=Cầu Thang (Lên)
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.circle=Vòng Tròn 2D
+tc.vm.mode.disabled=TẮT
+
+## Tiers
+tc.vm.tier.0=Gỗ
+tc.vm.tier.1=Đá
+tc.vm.tier.2=Sắt
+tc.vm.tier.3=Kim Cương
+tc.vm.tier.4=Netherite

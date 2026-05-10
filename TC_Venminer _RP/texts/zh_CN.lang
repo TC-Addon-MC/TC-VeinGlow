@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC CONTROL VEINMINER
+tc.vm.ui.lbl_user=§8玩家:
+tc.vm.ui.lbl_mode=§8模式:
+tc.vm.ui.lbl_status=§8状态:
+tc.vm.ui.status_on=§2● 开启
+tc.vm.ui.status_off=§4○ 关闭
+tc.vm.ui.btn_cycle_title=§0挖掘模式
+tc.vm.ui.btn_cycle_desc=§5更改挖掘方式
+tc.vm.ui.btn_blocks_title=§0过滤器
+tc.vm.ui.btn_blocks_desc=§5选择方块
+tc.vm.ui.btn_stats_title=§0统计
+tc.vm.ui.btn_stats_desc=§5查看进度
+tc.vm.ui.btn_lang_title=§0语言
+tc.vm.ui.btn_lang_desc=§5选择语言
+tc.vm.ui.btn_support_title=§e支持作者
+tc.vm.ui.btn_support_desc=§6捐赠与版权
+tc.vm.ui.btn_close=§c关闭
+tc.vm.ui.btn_back=§7返回
+tc.vm.ui.intro_title=§e§l作者与支持
+tc.vm.ui.intro_content=§f你好！我是 §bToanCao§f。\n\n§7感谢你使用此插件！\n\n§6● 项目: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ 规则: §7转载请注明 §fToanCao§7。
+tc.vm.ui.msg_saved=§a已保存!
+
+## Admin Config
+tc.vm.admin.title=§l§4系统设置
+tc.vm.admin.max_blocks=最大方块数
+tc.vm.admin.distance=扫描范围
+tc.vm.admin.exhaustion=消耗/方块
+tc.vm.admin.min_hunger=最小饥饿值
+tc.vm.admin.break_delay=挖掘延迟
+tc.vm.admin.msg_saved=§a已更新设置!
+
+## Block Filters
+tc.vm.filter.title=§l§2方块过滤
+tc.vm.filter.all=所有方块
+tc.vm.filter.ores=矿物
+tc.vm.filter.logs=木头
+tc.vm.filter.stones=石头
+tc.vm.filter.shovel=泥土/沙子
+tc.vm.filter.misc=其他
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] 模式: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] 语言: §e简体中文
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] 状态: 
+tc.vm.msg.status_on=§2开启
+tc.vm.msg.status_off=§4关闭
+tc.vm.msg.err_wrong_tool=§c需要工具等级: §e
+tc.vm.msg.err_hunger=§6你太饿了!
+tc.vm.msg.err_durability=§c工具已损坏!
+tc.vm.msg.mining_stopped=§e已停止.
+tc.vm.msg.mined_finish=§a完成!
+
+## Modes
+tc.vm.mode.standard=标准
+tc.vm.mode.tunnel=隧道
+tc.vm.mode.stairway=向下楼梯
+tc.vm.mode.stairway_up=向上楼梯
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=关闭
+
+## Tiers
+tc.vm.tier.0=木
+tc.vm.tier.1=石
+tc.vm.tier.2=铁
+tc.vm.tier.3=钻石
+tc.vm.tier.4=下界合金

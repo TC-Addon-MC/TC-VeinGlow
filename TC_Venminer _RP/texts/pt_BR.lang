@@ -1,0 +1,68 @@
+## UI & Menu
+tc.vm.ui.menu_title=§l§0TC CONTROL VEINMINER
+tc.vm.ui.lbl_user=§8Jogador:
+tc.vm.ui.lbl_mode=§8Modo:
+tc.vm.ui.lbl_status=§8Status:
+tc.vm.ui.status_on=§2● ATIVADO
+tc.vm.ui.status_off=§4○ DESATIVADO
+tc.vm.ui.btn_cycle_title=§0Mudar Modo
+tc.vm.ui.btn_cycle_desc=§5Alterar padrão
+tc.vm.ui.btn_blocks_title=§0Filtros
+tc.vm.ui.btn_blocks_desc=§5Selecionar blocos
+tc.vm.ui.btn_stats_title=§0Estatísticas
+tc.vm.ui.btn_stats_desc=§5Ver progresso
+tc.vm.ui.btn_lang_title=§0Idioma
+tc.vm.ui.btn_lang_desc=§5Selecionar idioma
+tc.vm.ui.btn_support_title=§eApoiar Criador
+tc.vm.ui.btn_support_desc=§6Doar e Termos
+tc.vm.ui.btn_close=§cFechar
+tc.vm.ui.btn_back=§7Voltar
+tc.vm.ui.intro_title=§e§lAUTOR E SUPORTE
+tc.vm.ui.intro_content=§fOlá! Eu sou §bToanCao§f.\n\n§7Considere me apoiar!\n\n§6● Projetos: §bcurseforge.com/members/toancao/projects\n§a● Paypal: §flikavn1919@gmail.com\n\n§c⚠ TERMOS: §7Dê créditos para §fToanCao §7ao compartilhar!
+tc.vm.ui.msg_saved=§aSalvo!
+
+## Admin Config
+tc.vm.admin.title=§l§4CONFIGURAÇÃO
+tc.vm.admin.max_blocks=Máx Blocos
+tc.vm.admin.distance=Raio
+tc.vm.admin.exhaustion=Exaustão
+tc.vm.admin.min_hunger=Fome Mínima
+tc.vm.admin.break_delay=Atraso
+tc.vm.admin.msg_saved=§aConfigurações salvas!
+
+## Block Filters
+tc.vm.filter.title=§l§2BLOCK FILTERS
+tc.vm.filter.all=All Blocks
+tc.vm.filter.ores=Ores
+tc.vm.filter.logs=Logs/Leaves
+tc.vm.filter.stones=Stones
+tc.vm.filter.shovel=Dirt/Sand
+tc.vm.filter.misc=Others
+
+## Messages
+tc.vm.msg.mode_switch=§8[§6TC_VM§8] Modo: §e
+tc.vm.msg.lang_switch=§8[§6TC_VM§8] Idioma: §ePortuguês
+tc.vm.msg.toggle_prefix=§8[§6TC_VM§8] Status: 
+tc.vm.msg.status_on=§2LIGADO
+tc.vm.msg.status_off=§4DESLIGADO
+tc.vm.msg.err_wrong_tool=§cNível necessário: §e
+tc.vm.msg.err_hunger=§6Muita fome!
+tc.vm.msg.err_durability=§cFerramenta quebrada!
+tc.vm.msg.mining_stopped=§eParado.
+tc.vm.msg.mined_finish=§aConcluído!
+
+## Modes
+tc.vm.mode.standard=Padrão
+tc.vm.mode.tunnel=Túnel
+tc.vm.mode.stairway=Baixo
+tc.vm.mode.stairway_up=Cima
+tc.vm.mode.small_square=3x3
+tc.vm.mode.large_square=3x3x3
+tc.vm.mode.disabled=DESATIVADO
+
+## Tiers
+tc.vm.tier.0=Madeira
+tc.vm.tier.1=Pedra
+tc.vm.tier.2=Ferro
+tc.vm.tier.3=Diamante
+tc.vm.tier.4=Netherita
